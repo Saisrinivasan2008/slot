@@ -28,8 +28,13 @@ Execute the program using runserver command.
 
 ## PROGRAM
 
+<img width="1312" height="673" alt="Screenshot 2026-12-01 083446" src="https://github.com/user-attachments/assets/b01aca55-b3aa-45de-9f40-808319e5682f" />
+
 
 ## OUTPUT
+
+
+<img width="1340" height="447" alt="Screenshot 2026-12-01 083429" src="https://github.com/user-attachments/assets/2cabcfa1-982c-4d67-ba32-54a57fdabf59" />
 
 
 ## RESULT
