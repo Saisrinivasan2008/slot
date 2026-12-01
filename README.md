@@ -1,5 +1,5 @@
 # Ex02 Time Table
-## Date:
+## Date: 01 - 12 - 2026
 
 ## AIM
 To write a html webpage page to display your slot timetable.
@@ -27,9 +27,11 @@ Add your course schedule using ```<td>``` tag.
 Execute the program using runserver command.
 
 ## PROGRAM
+<img width="1312" height="673" alt="Screenshot 2026-12-01 083446" src="https://github.com/user-attachments/assets/49754e39-2a20-40b6-860a-b138588a65ff" />
 
 
 ## OUTPUT
+<img width="1340" height="447" alt="Screenshot 2026-12-01 083429" src="https://github.com/user-attachments/assets/88b3ec80-2f10-4400-b097-8460e64f815d" />
 
 
 ## RESULT
